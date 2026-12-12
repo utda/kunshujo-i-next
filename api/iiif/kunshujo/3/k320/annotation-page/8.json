@@ -1,0 +1,43 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k320/annotation-page/8",
+  "type": "AnnotationPage",
+  "items": [
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k320/annotation/8/1",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "執事御中",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k320/canvas/8#xywh=918,551,3152,4704"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k320/annotation/8/2",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "雁皮紙",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k320/canvas/8#xywh=4084,586,3105,2546"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k320/annotation/8/3",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "特産品",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k320/canvas/8#xywh=4108,3084,3058,2160"
+    }
+  ]
+}

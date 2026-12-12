@@ -1,0 +1,79 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/annotation-page/8",
+  "type": "AnnotationPage",
+  "items": [
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/annotation/8/1",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "夜会",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/canvas/8#xywh=4369,725,2930,2491"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/annotation/8/2",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "田中芳男",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/canvas/8#xywh=2688,773,1552,2274"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/annotation/8/3",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "松方正義",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/canvas/8#xywh=1011,784,1627,2264"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/annotation/8/4",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "田中芳男",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/canvas/8#xywh=5697,3320,1661,1887"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/annotation/8/5",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "スペンサー",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/canvas/8#xywh=5582,3366,18,51"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/annotation/8/6",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "卒業式",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k360/canvas/8#xywh=5980,3881,1,135"
+    }
+  ]
+}

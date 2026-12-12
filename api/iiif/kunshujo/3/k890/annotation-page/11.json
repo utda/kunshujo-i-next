@@ -1,0 +1,55 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k890/annotation-page/11",
+  "type": "AnnotationPage",
+  "items": [
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k890/annotation/11/1",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "東京神田",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k890/canvas/11#xywh=2151,568,1955,1624"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k890/annotation/11/2",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "商標",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k890/canvas/11#xywh=4113,572,2932,4653"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k890/annotation/11/3",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "山葵漬",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k890/canvas/11#xywh=1114,593,1088,1542"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k890/annotation/11/4",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "山葵漬",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k890/canvas/11#xywh=1060,2157,3105,3036"
+    }
+  ]
+}

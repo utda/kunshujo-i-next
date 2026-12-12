@@ -1,0 +1,19 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k560/annotation-page/264",
+  "type": "AnnotationPage",
+  "items": [
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k560/annotation/264/1",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "Kimura's_hair_oils",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k560/canvas/264#xywh=4248,3108,2158,2039"
+    }
+  ]
+}

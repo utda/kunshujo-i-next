@@ -1,0 +1,31 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k680/annotation-page/40",
+  "type": "AnnotationPage",
+  "items": [
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k680/annotation/40/1",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "実用舎",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k680/canvas/40#xywh=1168,726,2890,4231"
+    },
+    {
+      "id": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k680/annotation/40/2",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "body": {
+        "type": "TextualBody",
+        "value": "ヘルリン靴",
+        "format": "text/plain",
+        "language": "ja"
+      },
+      "target": "https://utda.github.io/kunshujo-i-next/api/iiif/kunshujo/3/k680/canvas/40#xywh=4232,770,2721,4369"
+    }
+  ]
+}

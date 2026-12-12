@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ページが見つかりません / Page not found</title><meta name="robots" content="noindex"><meta name="generator" content="Astro; build 2026-12-12"><meta property="og:title" content="ページが見つかりません / Page not found"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:image" content="https://utda.github.io/kunshujo-i-next/images/og-default.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ページが見つかりません / Page not found"><meta name="twitter:image" content="https://utda.github.io/kunshujo-i-next/images/og-default.png"><link rel="icon" type="image/png" sizes="32x32" href="/kunshujo-i-next/images/kunshujo/favicon-32.png"><link rel="icon" type="image/png" href="/kunshujo-i-next/images/kunshujo/favicon-72.png"><link rel="apple-touch-icon" href="/kunshujo-i-next/images/kunshujo/apple-touch-icon.png"><!-- 表示の色（明暗）を、描く前に決める（ちらつき防止）。next-themes の代わり --><script>
+      (function () {
+        // JS が動くときだけ出す部品（明暗の切り替えなど）のための印
+        document.documentElement.classList.add('js');
+        try {
+          var t = localStorage.getItem('theme') || 'system';
+          var d = t === 'dark' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.classList.toggle('dark', d);
+          document.documentElement.style.colorScheme = d ? 'dark' : 'light';
+        } catch (e) {}
+      })();
+    </script><script type="application/json" id="dcb-ctx">{"locale":"ja","pathname":"/404"}</script><link rel="stylesheet" href="/kunshujo-i-next/_astro/Base.kY1ySmkc.css"><script type="module" src="/kunshujo-i-next/_astro/page.B3sWyS9n.js"></script></head><body><main class="min-h-screen bg-background"><div class="container mx-auto px-4 py-16 max-w-3xl"><section><p class="text-sm text-foreground-subtle mb-2">404</p><h1 class="text-3xl font-bold text-foreground mb-4">ページが見つかりません</h1><p class="text-foreground-muted mb-2">お探しのページは、移動したか、削除された可能性があります。</p><p class="text-foreground-muted mb-6">URL に誤りがないか、ご確認ください。</p></section><section lang="en" class="mt-8"><h2 class="text-2xl font-semibold text-foreground mb-4">Page not found</h2><p class="text-foreground-muted mb-6">The page you are looking for may have been moved or removed. Please check the URL.</p></section><nav aria-label="行き先 / Destinations" class="mt-10 border-t border-border pt-8"><ul class="space-y-3"><li><a class="text-link font-medium" href="/kunshujo-i-next/">トップページ</a> / <a class="text-link font-medium" href="/kunshujo-i-next/en/" lang="en">Top page</a></li></ul></nav></div></main><script>(function(){const legacy = {"site":"kunshujo","detail":"client","light":"item","fieldMap":{"agential":"person","org":"organization","place":"place","keyword":"keyword","time":"era","book":"item_title","color":"color","mtag":"machine_tag"},"idPrefixMap":{"chname":"person","org":"organization","time":"era"}};
+const root = "/kunshujo-i-next";
+const legacyBases = {"en":"/en","ja":""};
+const legacyLocales = {"all":["en","ja"],"default":"ja"};
+
+      // 移行前の URL（/item/ID、/entity/chname:名前、/search?fc-… など）を、新しい場所へ送る。該当しなければ何もしない
+      (function () {
+        var path = location.pathname;
+        if (root && path.indexOf(root) === 0) path = path.slice(root.length);
+        var qs = new URLSearchParams(location.search);
+        var loc = legacyLocales.default;
+        var localeRe = new RegExp('^/(' + legacyLocales.all.join('|') + ')(/.*)?$');
+        var m = path.match(localeRe);
+        if (m) { loc = m[1]; path = m[2] || '/'; }
+        if (path.replace(/\/+$/, '') === '/redirect' && qs.get('p')) {
+          var p = qs.get('p');
+          path = p.split('?')[0];
+          qs = new URLSearchParams(p.indexOf('?') >= 0 ? p.slice(p.indexOf('?')) : '');
+          m = path.match(localeRe);
+          if (m) { loc = m[1]; path = m[2] || '/'; }
+        }
+        // 新しい形の URL（複数サイトの形の /ja/s/…）は対象外
+        if (/^\/s\//.test(path)) return;
+        path = path.replace(/\/+$/, '') || '/';
+        var base = root + legacyBases[loc];
+        // 転送先が今の URL と同じ（新しい形の URL が 1 サイトの形でそのまま古い URL と重なる）なら、何もしない（転送が繰り返されないように）
+        var same = function (to) {
+          var cut = function (u) { return u.replace(/[?#].*$/, '').replace(/\/+$/, ''); };
+          var q = to.indexOf('?') >= 0 ? to.slice(to.indexOf('?')) : '';
+          return cut(base + to) === cut(location.pathname) && q === location.search;
+        };
+        var go = function (to) {
+          if (same(to)) return;
+          location.replace(base + (to.indexOf('?') >= 0 || to.slice(-1) === '/' ? to : to + '/'));
+        };
+        var strip = function (v) { return v.replace(/^\[[^\]]*\]\s*/, '').replace(/^[A-Za-z]+:/, ''); };
+        var parts = path.split('/').filter(Boolean).map(decodeURIComponent);
+        var first = parts[0];
+        if (!first) return go('');
+        // 1 件ごとの軽いページ（settings.lightPages）があれば、そこへ。/item/ID を直接開いて 404 になったのなら ID が無いので、動かずこのページを見せる
+        if (first === 'item' && parts[1] && legacy.light) return go('/' + legacy.light + '/' + encodeURIComponent(parts[1]));
+        if (first === 'item' && parts[1]) return go(legacy.detail === 'client' ? '/annotation/view/?id=' + encodeURIComponent(parts[1]) : '/annotation/' + encodeURIComponent(parts[1]));
+        if (first === 'object' && parts[1]) return go('/object/' + encodeURIComponent(parts[1]));
+        if (first === 'entity' && parts[1]) {
+          var old = parts.slice(1).join('/');
+          var i = old.indexOf(':');
+          var nid = i < 0 ? old : (legacy.idPrefixMap[old.slice(0, i)] || old.slice(0, i)) + old.slice(i);
+          fetch(root + '/data/' + legacy.site + '/entities.json').then(function (r) { return r.json(); }).then(function (list) {
+            var e = list.filter(function (x) { return x.id === nid; })[0];
+            go(e ? '/entity/' + e.slug : '/entity');
+          }, function () { go('/entity'); });
+          return;
+        }
+        if (first === 'search') {
+          var sub = parts[1];
+          if (sub === 'list') return go('/other');
+          if (sub === 'entity') { var t = qs.get('fc-タイプ'); return go('/entity/' + (t ? '?type=' + encodeURIComponent(({ '人物': 'person', '組織': 'organization', '場所': 'place', '時間': 'era', 'キーワード': 'keyword' })[t] || '') : '')); }
+          if (sub === 'object') { var o = []; ['mtag', 'color', 'score'].forEach(function (k) { var v = qs.get('fc-' + k); if (v) o.push(k + '=' + encodeURIComponent(v)); }); return go('/object/' + (o.length ? '?' + o.join('&') : '')); }
+          var q = new URLSearchParams(); var n = 0;
+          qs.forEach(function (v, k) {
+            if (k.indexOf('fc-') === 0 && legacy.fieldMap[k.slice(3)]) {
+              q.set('filters[' + n + '][field]', legacy.fieldMap[k.slice(3)]);
+              q.set('filters[' + n + '][values][0]', strip(v));
+              q.set('filters[' + n + '][type]', 'any'); n++;
+            }
+          });
+          var kw = qs.getAll('keyword').join(' ');
+          if (kw) q.set('q', kw);
+          return go('/annotation/' + (q.toString() ? '?' + q.toString() : ''));
+        }
+        if (first === 'category') return go('/category' + (parts[1] && ['item', 'entity', 'object'].indexOf(parts[1]) >= 0 ? '/' + parts[1] : ''));
+        if (first === 'map') return go('/annotation/map');
+        if (first === 'news') return go('/news' + (parts[1] ? '/' + encodeURIComponent(parts[1]) : ''));
+        if (first === 'page' && parts[1]) return go(['about', 'reuse'].indexOf(parts[1]) >= 0 ? '/pages/' + parts[1] : '');
+        if (['example', 'history', 'vis'].indexOf(first) >= 0) return go('/' + first);
+      })();
+    })();</script><!-- 先読みの補い（行き先の島の JS を先に読み込む）。src/scripts/warm-islands.ts --><script type="module">var e=new Set;function t(n){e.has(n)||(e.add(n),fetch(n).then(e=>e.ok?e.text():``).then(e=>{for(let r of e.matchAll(/(?:\bfrom|\bimport)\s*"(\.{1,2}\/[^"]+\.js)"/g))t(new URL(r[1],n).href)}).catch(()=>{}))}function n(t){e.has(t)||(e.add(t),fetch(t).catch(()=>{}))}function r(r){let i=r?.closest?.(`a[href]`);if(!(i instanceof HTMLAnchorElement)||i.origin!==location.origin||i.target===`_blank`||i.hasAttribute(`download`))return;let a=i.href.split(`#`)[0];a===location.href.split(`#`)[0]||e.has(a)||navigator.connection?.saveData||(e.add(a),fetch(a,{credentials:`same-origin`}).then(e=>e.ok&&(e.headers.get(`content-type`)||``).includes(`html`)?e.text():``).then(e=>{let r=e=>new URL(e.replace(/&amp;/g,`&`),a).href,i=e=>!e.startsWith(`(`);for(let n of e.matchAll(/\s(?:component-url|renderer-url)="([^"]+)"/g))i(n[1])&&t(r(n[1]));for(let n of e.matchAll(/<script type="module" src="([^"]+)"/g))i(n[1])&&t(r(n[1]));for(let t of e.matchAll(/<link rel="stylesheet" href="([^"]+)"/g))i(t[1])&&n(r(t[1]))}).catch(()=>{}))}var i={passive:!0,capture:!0};document.addEventListener(`mouseover`,e=>r(e.target),i),document.addEventListener(`touchstart`,e=>r(e.target),i),document.addEventListener(`focusin`,e=>r(e.target),i);</script><!-- 明暗の切り替えのボタン（src/components/layout/toggle-theme.tsx）が押されたときの動き --><script type="module">document.addEventListener(`click`,e=>{if(!e.target?.closest?.(`[data-theme-toggle]`))return;let t=document.documentElement,n=!t.classList.contains(`dark`);try{localStorage.setItem(`theme`,n?`dark`:`light`)}catch{}t.classList.toggle(`dark`,n),t.style.colorScheme=n?`dark`:`light`,window.dispatchEvent(new Event(`dcb:theme`))});</script></body></html>

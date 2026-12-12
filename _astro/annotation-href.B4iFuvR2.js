@@ -1,0 +1,1 @@
+import{u as e}from"./ctx.D-0iL0m6.js";function t(t,n,r){return r===`client`?e(t,`/annotation/view?id=${encodeURIComponent(n)}`):e(t,`/annotation/${encodeURIComponent(n)}`)}export{t};

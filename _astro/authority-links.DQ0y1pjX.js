@@ -1,0 +1,1 @@
+import{l as e,t}from"./ctx.D-0iL0m6.js";function n(n,r,i,a){let o=new URLSearchParams;return i?(o.set(`filters[0][field]`,i),o.set(`filters[0][values][0]`,a),o.set(`filters[0][type]`,`any`)):o.set(`q`,a),`${t}${e(r,n,`/annotation/?${o.toString()}`)}`}export{n as t};

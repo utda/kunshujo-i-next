@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime.WkwZ5CU-.js";import{t}from"./react.DnRHqEcI.js";import{i as n}from"./ctx.D-0iL0m6.js";import{t as r}from"./jsx-runtime.C2aMnSBe.js";var i=e(t());r();var a=(0,i.createContext)(null);function o(){let e=(0,i.useContext)(a)??n().siteConfig??null;if(!e)throw Error(`useSiteConfig must be used within a SiteConfigProvider`);return e}export{o as t};

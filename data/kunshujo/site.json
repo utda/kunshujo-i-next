@@ -1,0 +1,908 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://example.org/iiif/kunshujo/collection/3/top.json",
+  "type": "Collection",
+  "label": {
+    "ja": [
+      "電子展示『捃拾帖』（拡張版）"
+    ],
+    "en": [
+      "Digital Exhibition \"Kunshujo\" - Advanced"
+    ]
+  },
+  "summary": {
+    "ja": [
+      "このシステムは、東京大学総合図書館所蔵『捃拾帖』の検索・閲覧を中心とした電子展示サイトです。機械学習を利用した実験的なデータ表示なども実装しています。"
+    ],
+    "en": [
+      "This system is a digital exhibition site centered on searching and browsing the \"Kunshujo\" collection held by the University of Tokyo General Library. It also implements experimental data displays using machine learning."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/kunshujou/A00_6010/001/001_0002.tif/3337,684,2494,3336/,300/0/default.jpg",
+      "type": "Image",
+      "format": "image/jpeg"
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Default Locale"
+        ],
+        "ja": [
+          "デフォルト言語"
+        ]
+      },
+      "value": {
+        "none": [
+          "ja"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Supported Locales"
+        ],
+        "ja": [
+          "対応言語"
+        ]
+      },
+      "value": {
+        "none": [
+          "ja",
+          "en"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Theme"
+      ],
+      "ja": [
+        "テーマ"
+      ]
+    },
+    "value": {
+      "none": [
+        "{\"primaryColor\":\"#096fbe\"}"
+      ]
+    }
+  },
+  "provider": [
+    {
+      "id": "https://www.lib.u-tokyo.ac.jp/",
+      "type": "Agent",
+      "label": {
+        "ja": [
+          "東京大学附属図書館 学術資産アーカイブ化推進室"
+        ],
+        "en": [
+          "UTokyo Academic Archives Project Office, University of Tokyo Library System"
+        ]
+      }
+    }
+  ],
+  "rendering": [
+    {
+      "id": "settings",
+      "type": "Text",
+      "label": {
+        "en": [
+          "Settings"
+        ],
+        "ja": [
+          "設定"
+        ]
+      },
+      "format": "application/json",
+      "body": {
+        "showNews": true,
+        "showAbout": true,
+        "organization": "東京大学",
+        "favicon": {
+          "icon": "/images/kunshujo/favicon-72.png",
+          "small": "/images/kunshujo/favicon-32.png",
+          "appleTouch": "/images/kunshujo/apple-touch-icon.png"
+        },
+        "viewer": {
+          "pageLayout": "individuals",
+          "mobileLayout": true,
+          "defaultPanelTab": "annotations",
+          "hideSingleImageTab": true,
+          "fitToLinkedRegion": true
+        },
+        "navigation": [
+          {
+            "path": "/item",
+            "labelKey": "items"
+          },
+          {
+            "path": "/annotation",
+            "labelKey": "annotations"
+          },
+          {
+            "path": "/other",
+            "labelKey": "other"
+          },
+          {
+            "path": "/annotation/map",
+            "labelKey": "annotationMap"
+          },
+          {
+            "path": "/example",
+            "labelKey": "example"
+          },
+          {
+            "path": "/compare",
+            "labelKey": "compare"
+          }
+        ],
+        "disabledPages": [
+          "timeline",
+          "wordcloud"
+        ],
+        "home": {
+          "search": {
+            "path": "/annotation",
+            "param": "q"
+          },
+          "entries": [
+            {
+              "path": "/example",
+              "labelKey": "example",
+              "description": {
+                "ja": "本システムの検索例を紹介します。",
+                "en": "Browse search examples for this system."
+              }
+            },
+            {
+              "path": "/annotation",
+              "labelKey": "annotations",
+              "countFrom": "annotationSearch",
+              "description": {
+                "ja": "貼り込み資料 {count} 件を検索します。題名・人物・地名・キーワードなどで探せます",
+                "en": "Search {count} pasted materials by title, people, places and keywords"
+              }
+            },
+            {
+              "path": "/other",
+              "labelKey": "other",
+              "description": {
+                "ja": "貼り込み資料以外を検索します。",
+                "en": "Search items other than pasted materials."
+              }
+            },
+            {
+              "path": "/annotation/map",
+              "labelKey": "annotationMap",
+              "description": {
+                "ja": "地図から探す",
+                "en": "Search by map"
+              }
+            },
+            {
+              "path": "/vis",
+              "labelKey": "viz",
+              "description": {
+                "ja": "各種可視化を行います。",
+                "en": "Various visualizations."
+              }
+            },
+            {
+              "path": "/item",
+              "labelKey": "items",
+              "countFrom": "search",
+              "description": {
+                "ja": "収録している {count} 帖の全巻目次から、帖を選んで見られます",
+                "en": "Browse the {count} volumes in the volume index"
+              }
+            },
+            {
+              "path": "/compare",
+              "labelKey": "compare",
+              "description": {
+                "ja": "二つの帖の同じ位置を、横に並べて見比べられます",
+                "en": "Place two volumes side by side"
+              }
+            }
+          ]
+        },
+        "footerLinks": [
+          {
+            "group": {
+              "ja": "このサイトについて",
+              "en": "About this site"
+            },
+            "label": {
+              "ja": "このサイトについて",
+              "en": "About this site"
+            },
+            "path": "/pages/about"
+          },
+          {
+            "group": {
+              "ja": "このサイトについて",
+              "en": "About this site"
+            },
+            "label": {
+              "ja": "利用条件",
+              "en": "Reuse"
+            },
+            "path": "/pages/reuse"
+          },
+          {
+            "group": {
+              "ja": "このサイトについて",
+              "en": "About this site"
+            },
+            "label": {
+              "ja": "検索例",
+              "en": "Browse by Example"
+            },
+            "path": "/example"
+          },
+          {
+            "group": {
+              "ja": "このサイトについて",
+              "en": "About this site"
+            },
+            "label": {
+              "ja": "お知らせ",
+              "en": "News"
+            },
+            "path": "/news"
+          },
+          {
+            "group": {
+              "ja": "機能",
+              "en": "Tools"
+            },
+            "label": {
+              "ja": "検索",
+              "en": "Search"
+            },
+            "path": "/annotation"
+          },
+          {
+            "group": {
+              "ja": "機能",
+              "en": "Tools"
+            },
+            "label": {
+              "ja": "その他の検索",
+              "en": "Other Search"
+            },
+            "path": "/other"
+          },
+          {
+            "group": {
+              "ja": "機能",
+              "en": "Tools"
+            },
+            "label": {
+              "ja": "地図",
+              "en": "Map"
+            },
+            "path": "/annotation/map"
+          },
+          {
+            "group": {
+              "ja": "機能",
+              "en": "Tools"
+            },
+            "label": {
+              "ja": "可視化",
+              "en": "Visualization"
+            },
+            "path": "/vis"
+          },
+          {
+            "group": {
+              "ja": "機能",
+              "en": "Tools"
+            },
+            "label": {
+              "ja": "全巻目次",
+              "en": "Volume Index"
+            },
+            "path": "/item"
+          },
+          {
+            "group": {
+              "ja": "機能",
+              "en": "Tools"
+            },
+            "label": {
+              "ja": "比較",
+              "en": "Compare"
+            },
+            "path": "/compare"
+          },
+          {
+            "group": {
+              "ja": "機能",
+              "en": "Tools"
+            },
+            "label": {
+              "ja": "データのダウンロード",
+              "en": "Data download"
+            },
+            "path": "/data"
+          },
+          {
+            "group": {
+              "ja": "リンク",
+              "en": "Links"
+            },
+            "label": {
+              "ja": "電子展示『捃拾帖』",
+              "en": "Digital Exhibition \"Kunshujo\""
+            },
+            "url": "https://kunshujo.dl.itc.u-tokyo.ac.jp/",
+            "external": true
+          },
+          {
+            "group": {
+              "ja": "リンク",
+              "en": "Links"
+            },
+            "label": {
+              "ja": "田中芳男・博物学コレクション",
+              "en": "Tanaka Yoshio Natural History Collection"
+            },
+            "url": "https://da.dl.itc.u-tokyo.ac.jp/portal/collection/tanaka/",
+            "external": true
+          }
+        ],
+        "footerNote": {
+          "ja": "東京大学附属図書館　学術資産アーカイブ化推進室\nE-mail：digital-archive [at] lib.u-tokyo.ac.jp\n資料の画像は、東京大学の IIIF サーバから読み込んで表示しています。",
+          "en": "UTokyo Academic Archives Project Office（General Affairs Division, University of Tokyo Library System)\nE-mail：digital-archive [at] lib.u-tokyo.ac.jp\nImages of the materials are loaded from the IIIF servers of the University of Tokyo."
+        },
+        "compare": [
+          {
+            "item": "k010",
+            "canvas": 2,
+            "title": {
+              "ja": "捃拾帖 一と捃拾帖 二",
+              "en": "捃拾帖 一 and 捃拾帖 二"
+            },
+            "description": {
+              "ja": "同じ貼り込みの位置を、二つの帖で並べて見比べます。",
+              "en": "Compare the same page position of two volumes side by side."
+            },
+            "with": [
+              {
+                "item": "k020",
+                "canvas": 2
+              }
+            ]
+          },
+          {
+            "item": "k030",
+            "canvas": 2,
+            "title": {
+              "ja": "捃拾帖 三と捃拾帖 四",
+              "en": "捃拾帖 三 and 捃拾帖 四"
+            },
+            "description": {
+              "ja": "同じ貼り込みの位置を、二つの帖で並べて見比べます。",
+              "en": "Compare the same page position of two volumes side by side."
+            },
+            "with": [
+              {
+                "item": "k040",
+                "canvas": 2
+              }
+            ]
+          },
+          {
+            "item": "k050",
+            "canvas": 2,
+            "title": {
+              "ja": "捃拾帖 五と捃拾帖 六",
+              "en": "捃拾帖 五 and 捃拾帖 六"
+            },
+            "description": {
+              "ja": "同じ貼り込みの位置を、二つの帖で並べて見比べます。",
+              "en": "Compare the same page position of two volumes side by side."
+            },
+            "with": [
+              {
+                "item": "k060",
+                "canvas": 2
+              }
+            ]
+          }
+        ],
+        "annotationDetail": "client",
+        "lightPages": {
+          "path": "item"
+        },
+        "heroCtaLabel": {
+          "ja": "資料を見る",
+          "en": "Try Out"
+        },
+        "search": {
+          "indexPath": "/data/kunshujo/items-index.json",
+          "searchFields": [
+            {
+              "field": "title",
+              "weight": 3
+            },
+            {
+              "field": "id",
+              "weight": 1
+            }
+          ],
+          "facets": [],
+          "listFields": []
+        },
+        "annotationSearch": {
+          "indexPath": "/data/kunshujo/annotations-index.json",
+          "thumbnailSize": "400,",
+          "entityFields": [
+            {
+              "field": "person",
+              "type": "person"
+            },
+            {
+              "field": "organization",
+              "type": "organization"
+            },
+            {
+              "field": "place",
+              "type": "place"
+            },
+            {
+              "field": "era",
+              "type": "era"
+            },
+            {
+              "field": "keyword",
+              "type": "keyword"
+            }
+          ],
+          "annotationFields": [
+            {
+              "field": "form",
+              "source": "形態分類"
+            },
+            {
+              "field": "subject",
+              "source": "内容分類"
+            },
+            {
+              "field": "color",
+              "source": "色"
+            },
+            {
+              "field": "machine_tag",
+              "source": "機械タグ"
+            }
+          ],
+          "numericFields": [
+            {
+              "field": "seq",
+              "parser": "sequence"
+            }
+          ],
+          "sortOptions": [
+            {
+              "name": {
+                "ja": "検索語に近い順",
+                "en": "Best match"
+              },
+              "value": "score",
+              "direction": "desc"
+            },
+            {
+              "name": {
+                "ja": "全巻目次の順",
+                "en": "Volume order"
+              },
+              "value": "seq",
+              "direction": "asc"
+            }
+          ],
+          "facets": [
+            {
+              "field": "item_title",
+              "label": {
+                "ja": "帖",
+                "en": "Volume"
+              },
+              "type": "value"
+            },
+            {
+              "field": "form",
+              "label": {
+                "ja": "形態分類",
+                "en": "Form"
+              },
+              "type": "value"
+            },
+            {
+              "field": "subject",
+              "label": {
+                "ja": "内容分類",
+                "en": "Subject"
+              },
+              "type": "value"
+            },
+            {
+              "field": "person",
+              "label": {
+                "ja": "人物",
+                "en": "People"
+              },
+              "type": "value"
+            },
+            {
+              "field": "organization",
+              "label": {
+                "ja": "組織",
+                "en": "Organizations"
+              },
+              "type": "value"
+            },
+            {
+              "field": "place",
+              "label": {
+                "ja": "地名",
+                "en": "Places"
+              },
+              "type": "value"
+            },
+            {
+              "field": "era",
+              "label": {
+                "ja": "時代",
+                "en": "Eras"
+              },
+              "type": "value"
+            },
+            {
+              "field": "keyword",
+              "label": {
+                "ja": "キーワード",
+                "en": "Keywords"
+              },
+              "type": "value"
+            },
+            {
+              "field": "color",
+              "label": {
+                "ja": "色",
+                "en": "Colors"
+              },
+              "type": "value"
+            },
+            {
+              "field": "machine_tag",
+              "label": {
+                "ja": "機械タグ",
+                "en": "Machine tags"
+              },
+              "type": "value"
+            }
+          ],
+          "hideResultLocator": true,
+          "hideExport": true,
+          "layouts": [
+            "grid",
+            "list",
+            "graph"
+          ]
+        },
+        "footerOptions": {
+          "compact": true,
+          "hideCopyright": true,
+          "hideSitesLink": true,
+          "hideThemeToggle": true
+        },
+        "detailHeader": true,
+        "dataUpdated": "2022-08-30",
+        "authority": {
+          "entityPages": true,
+          "objectPages": true,
+          "related": true,
+          "examples": true,
+          "history": true,
+          "otherSearch": true,
+          "categories": true,
+          "dataUpdated": "2022-08-30",
+          "termsPath": "/pages/reuse",
+          "searchFields": {
+            "person": "person",
+            "organization": "organization",
+            "place": "place",
+            "era": "era",
+            "keyword": "keyword"
+          },
+          "visualizations": [
+            {
+              "title": {
+                "ja": "アイテムの可視化 1",
+                "en": "Item Visualization 1"
+              },
+              "description": {
+                "ja": "NYPLが公開する手法を用いた可視化を行います。",
+                "en": "Visualization using the method published by NYPL."
+              },
+              "url": "https://utda.github.io/kunshujo-a/item/pd/",
+              "image": "/images/kunshujo/pd_banner_magnified.webp"
+            },
+            {
+              "title": {
+                "ja": "アイテムの可視化 2",
+                "en": "Item Visualization 2"
+              },
+              "description": {
+                "ja": "Yale大学が公開する手法「PixPlot」を用いた可視化を行います。",
+                "en": "Visualization using the \"PixPlot\" method published by Yale University."
+              },
+              "url": "https://utda.github.io/kunshujo-a/item/pp/",
+              "image": "/images/kunshujo/pixplot.webp"
+            },
+            {
+              "title": {
+                "ja": "オブジェクトの可視化 1",
+                "en": "Object Visualization 1"
+              },
+              "description": {
+                "ja": "NYPLが公開する手法を用いた可視化を行います。",
+                "en": "Visualization using the method published by NYPL."
+              },
+              "url": "https://utda.github.io/kunshujo-a/object/pd/",
+              "image": "/images/kunshujo/pd_banner_magnified.webp"
+            },
+            {
+              "title": {
+                "ja": "オブジェクトの可視化 2",
+                "en": "Object Visualization 2"
+              },
+              "description": {
+                "ja": "Yale大学が公開する手法「PixPlot」を用いた可視化を行います。",
+                "en": "Visualization using the \"PixPlot\" method published by Yale University."
+              },
+              "url": "https://utda.github.io/kunshujo-a/object/pp/",
+              "image": "/images/kunshujo/pixplot.webp"
+            }
+          ],
+          "searchTargets": [
+            {
+              "id": "entity",
+              "name": {
+                "key": "entity"
+              },
+              "pageTitle": {
+                "key": "entity"
+              },
+              "description": {
+                "key": "descEntity"
+              },
+              "data": "entities.json",
+              "keywordFields": [
+                "label",
+                "description"
+              ],
+              "filters": [
+                {
+                  "id": "type",
+                  "field": "type",
+                  "label": {
+                    "key": "type"
+                  },
+                  "kind": "buttons",
+                  "valueLabelKey": "types",
+                  "order": [
+                    "person",
+                    "organization",
+                    "place",
+                    "era",
+                    "keyword"
+                  ]
+                }
+              ],
+              "sorts": [
+                {
+                  "id": "count",
+                  "label": {
+                    "key": "sortCount"
+                  },
+                  "field": "count",
+                  "type": "number",
+                  "direction": "desc",
+                  "thenBy": "label"
+                },
+                {
+                  "id": "label",
+                  "label": {
+                    "key": "sortLabel"
+                  },
+                  "field": "label",
+                  "type": "text"
+                }
+              ],
+              "layouts": [
+                "grid",
+                "list",
+                "graph"
+              ],
+              "defaultLayout": "grid",
+              "title": {
+                "field": "label"
+              },
+              "image": "thumbnail",
+              "summary": "description",
+              "meta": [
+                {
+                  "field": "type",
+                  "label": {
+                    "key": "type"
+                  },
+                  "valueLabelKey": "types"
+                },
+                {
+                  "field": "count",
+                  "label": {
+                    "key": "frequency"
+                  }
+                }
+              ],
+              "link": {
+                "type": "detail",
+                "path": "entity",
+                "idField": "slug"
+              },
+              "stats": {
+                "title": {
+                  "key": "byEntity"
+                },
+                "description": {
+                  "key": "descByEntity"
+                }
+              },
+              "pageSize": 48
+            },
+            {
+              "id": "object",
+              "path": "object",
+              "name": {
+                "key": "mtag"
+              },
+              "pageTitle": {
+                "key": "objectSearch"
+              },
+              "description": {
+                "key": "descMtag"
+              },
+              "data": "objects.json",
+              "filters": [
+                {
+                  "id": "mtag",
+                  "field": "label",
+                  "param": "mtag",
+                  "label": {
+                    "key": "mtag"
+                  },
+                  "displayField": {
+                    "en": "labelEn"
+                  }
+                },
+                {
+                  "id": "color",
+                  "field": "color",
+                  "label": {
+                    "key": "color"
+                  }
+                },
+                {
+                  "id": "score",
+                  "field": "score",
+                  "label": {
+                    "key": "score"
+                  },
+                  "valueSort": "valueDesc"
+                }
+              ],
+              "sorts": [
+                {
+                  "id": "score",
+                  "label": {
+                    "key": "sortScore"
+                  },
+                  "field": "score",
+                  "type": "number",
+                  "direction": "desc"
+                },
+                {
+                  "id": "label",
+                  "label": {
+                    "key": "sortLabel"
+                  },
+                  "field": "label",
+                  "type": "text"
+                }
+              ],
+              "layouts": [
+                "grid",
+                "list",
+                "graph"
+              ],
+              "defaultLayout": "grid",
+              "title": {
+                "field": "label",
+                "fieldByLocale": {
+                  "en": "labelEn"
+                }
+              },
+              "image": "thumbnail",
+              "meta": [
+                {
+                  "field": "score",
+                  "label": {
+                    "key": "score"
+                  },
+                  "labelInGrid": true
+                },
+                {
+                  "field": "color",
+                  "label": {
+                    "key": "color"
+                  },
+                  "listOnly": true
+                }
+              ],
+              "link": {
+                "type": "detail",
+                "path": "object",
+                "idField": "id"
+              },
+              "gridSize": "small",
+              "stats": {
+                "title": {
+                  "key": "byMtag"
+                },
+                "description": {
+                  "key": "descByMtag"
+                }
+              },
+              "pageSize": 60
+            }
+          ]
+        },
+        "mapInitialView": {
+          "center": [
+            137.5,
+            36.5
+          ],
+          "zoom": 4.2
+        },
+        "legacyRedirects": {
+          "fieldMap": {
+            "agential": "person",
+            "org": "organization",
+            "place": "place",
+            "keyword": "keyword",
+            "time": "era",
+            "book": "item_title",
+            "color": "color",
+            "mtag": "machine_tag"
+          },
+          "idPrefixMap": {
+            "chname": "person",
+            "org": "organization",
+            "time": "era"
+          }
+        },
+        "heroCtaPath": "/annotation"
+      }
+    }
+  ]
+}

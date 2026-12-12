@@ -1,0 +1,1 @@
+import{t as e}from"./ClusterMap.D7E2QH0D.js";import{t}from"./jsx-runtime.C2aMnSBe.js";var n=t();function r({lat:t,lng:r,title:i}){return(0,n.jsx)(e,{points:[{id:`loc`,lat:t,lng:r,title:i}],cluster:!1,initialZoom:13})}export{r as t};
